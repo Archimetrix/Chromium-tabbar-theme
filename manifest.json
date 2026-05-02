@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Glass Theme V3 (Balanced)",
+  "version": "1.0",
+  "theme": {
+    "images": {
+      "theme_frame": "theme_frame.png",
+      "theme_toolbar": "theme_toolbar.png"
+    },
+    "colors": {
+      "frame": [10, 10, 15],
+      "toolbar": [15, 15, 20],
+      "tab_text": [255, 255, 255],
+      "bookmark_text": [230, 230, 230]
+    },
+  "properties": {
+  "theme_frame_alignment": [ "right", "top" ],
+  "theme_toolbar_alignment": [ "right", "top" ]
+  }
+  }
+}
